@@ -1,1 +1,1 @@
-[Схема к домашней работе](gnome_sort.png)
+[Схема к домашней работе](gnome_sort_scheme.png)
